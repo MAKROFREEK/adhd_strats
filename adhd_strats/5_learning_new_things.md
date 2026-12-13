@@ -8,7 +8,8 @@ Hyperfixation is fuel and trap at once. Cap it.
 
 2. **Inject Novelty (Dopamine Fuel)**
 * Change environment, apps, textbooks, or sub-topics weekly.
-* Programming: switch tutorials to building tiny broken scripts. German: switch flashcards to listening and speaking.
+* Programming: switch tutorials to building tiny broken scripts.
+* Language learning: switch flashcards to listening and speaking.
 
 3. **Micro-Deliverables**
 * Giant goals cause paralysis. Aim for one tiny functional output daily: one line of code, one spoken sentence.

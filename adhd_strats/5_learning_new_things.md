@@ -1,18 +1,19 @@
-## Learning new things
+# Learning new things
 
+Hyperfixation is fuel and trap at once. Cap it.
 
-## **Fix mechanisms:**
+1. **Pace the Hyperfixation (Artificial Ceiling)**
+* Week 1 limit is 20 minutes daily. Do not binge six hours.
+* Stop while it is still fun. That preserves dopamine for tomorrow.
 
-1. **Pace Hyperfixation (Artificial Ceiling):**
-* Week 1 limit: Max 20 mins daily. Do not binge 6 hours. Force stop while fun. Preserves dopamine for tomorrow.
+2. **Inject Novelty (Dopamine Fuel)**
+* Change environment, apps, textbooks, or sub-topics weekly.
+* Programming: switch tutorials to building tiny broken scripts. German: switch flashcards to listening and speaking.
 
-2. **Inject Novelty (Dopamine Fuel):**
-* Change environment, apps, textbooks, or sub-topics weekly. Programming: switch tutorials to building tiny broken scripts. German: switch flashcards to listening/speaking.
+3. **Micro-Deliverables**
+* Giant goals cause paralysis. Aim for one tiny functional output daily: one line of code, one spoken sentence.
 
-3. **Micro-Deliverables:**
-* Giant goals trigger paralysis. Aim for tiny functional outputs daily (one line of code, one spoken sentence).
+4. **Reduce Friction**
+* Leave the editor or notebook open on the desk. Returning costs zero setup.
 
-4. **Reduce Friction:**
-* Leave editor/notebook open on desk. Zero setup barrier when returning.
-
-Action: Stop binging. Limit time. Force novelty rotation.
+**Action:** Stop binging. Limit the time. Force novelty rotation.

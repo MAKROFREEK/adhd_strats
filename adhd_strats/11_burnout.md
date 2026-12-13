@@ -1,11 +1,13 @@
-1. **Burnout Collapse (System Crash):**
+# Burnout
 
-* **What happens:** Prefrontal cortex offline. Dopamine tanks flat. Zero cognitive RAM. Basic tasks (shower, eat) feel impossible. Pure paralysis + guilt loop.
-* **Root cause:** Chronic masking + forcing executive function past hardware limits for months or years.
+System crash. Recovery is not productivity.
 
-2. **Recovery Protocol:**
+1. **Burnout Collapse**
+* **What happens:** The prefrontal cortex goes offline, dopamine tanks flat, cognitive RAM hits zero. Basic tasks (shower, eat) feel impossible. Pure paralysis plus guilt loop.
+* **Root cause:** Chronic masking and forcing executive function past hardware limits for months or years.
 
-* **Radical Triage:** Drop 90% obligations immediately. Work, social, non-essential chores stop. Survival only (water, food, sleep).
-* **Zero-Demand Rest:** Stop trying to "fix" or optimize. Guilt-free shutdown. Dark room, sensory reduction.
-* **Nervous System Reset:** Heavy blankets, low light, silence, cold water, gentle walks. Move body from survival mode (fight/flight) to rest.
-* **Slow Ramp-Up:** Zero productivity goals for weeks. Add tiny, safe dopamine anchors (music, favorite food) before touching work or life tasks.
+2. **Recovery Protocol**
+* **Radical triage:** Drop 90% of obligations now. Work, social life, and non-essential chores stop. Survival only: water, food, sleep.
+* **Zero-demand rest:** Stop trying to fix or optimize. Guilt-free shutdown, dark room, sensory reduction.
+* **Nervous system reset:** Heavy blankets, low light, silence, cold water, gentle walks. Move the body from fight-or-flight to rest.
+* **Slow ramp-up:** Zero productivity goals for weeks. Add tiny safe dopamine anchors (music, favorite food) before touching work or life tasks.

@@ -1,14 +1,17 @@
-1. **Estrogen & Dopamine Mechanism:**
+# Hormones
 
-* Estrogen boost dopamine synthesis and inhibit dopamine transporter (keeps dopamine active longer). High estrogen = high stimulant efficacy.
-* Progesterone increase dopamine breakdown.
+Cycle phase changes the dose that actually works.
 
-2. **Luteal Phase Crash (Pre-Period):**
+1. **Estrogen and Dopamine Mechanism**
+* Estrogen boosts dopamine synthesis and inhibits the dopamine transporter, so dopamine stays active longer. High estrogen means high stimulant efficacy.
+* Progesterone speeds dopamine breakdown.
 
-* Estrogen and progesterone plummet sharply after ovulation and during menstruation.
-* Baseline dopamine tank. Stimulants have no raw neurotransmitter pool to amplify. Medication feel like sugar pill. Executive function flatline.
+2. **Luteal Phase Crash (Pre-Period)**
+* Estrogen and progesterone drop sharply after ovulation and during menstruation.
+* Baseline dopamine tanks. Stimulants have no neurotransmitter pool to amplify, so medication feels like a sugar pill. Executive function flatlines.
 
-3. **Action:**
+3. **Action**
+* Track the cycle. Anticipate the week of zero focus.
+* Discuss a temporary luteal-phase dose tweak with a psychiatrist. Do not double dose unprescribed.
 
-* Track cycle. Anticipate week of zero focus.
-* Discuss temporary luteal-phase dose tweak or booster strategy with psychiatrist. Do not double dose unprescribed.
+*Not medical advice. Doses and blood work belong to a doctor.*

@@ -1,11 +1,13 @@
-1. **Masking Cost (Price Paid):**
+# Masking
 
-* Cognitive battery drain. Constant self-monitoring, suppressing stims, manual executive control.
-* Post-work collapse: explosive irritability at home where mask drop safely.
-* Identity erosion: losing real self beneath neurotypical performance.
+The performance works. The bill arrives later.
 
-2. **Energy Debt Repayment Mechanism:**
+1. **Masking Cost (Price Paid)**
+* The cognitive battery drains. Constant self-monitoring, suppressed stims, manual executive control.
+* Post-work collapse: explosive irritability at home, where the mask can drop safely.
+* Identity erosion: the real self disappears beneath neurotypical performance.
 
-* Unmasking window: safe solitude, zero social filters, full permission to stim.
-* Transition buffer: strict sensory deprivation (silence, dark room) immediately post-work before interacting with home or world.
-* Exposure cap: limit daily masking hours. Protect remaining energy reserve.
+2. **Energy Debt Repayment**
+* **Unmasking window:** Safe solitude, zero social filters, full permission to stim.
+* **Transition buffer:** Strict sensory deprivation (silence, dark room) right after work, before interacting with home or world.
+* **Exposure cap:** Limit daily masking hours. Protect the remaining energy reserve.

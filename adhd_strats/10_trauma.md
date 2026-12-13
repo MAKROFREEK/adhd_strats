@@ -1,8 +1,13 @@
-1. **Guilt & Shame**
-Decades "lazy"/"failure" labels = chronic micro-trauma. Internal self-hatred. Systems fail when core emotional wound active.
-Root: Neurodivergent brain in neurotypical world. Not moral failure.
+# Trauma
 
-2. **Action:**
-* Separate identity from output. Task fail $\neq$ human fail.
-* Intercept inner critic loop. Catch shame spiral early.
-* Process via trauma-informed therapy (IFS / EMDR). Environment hacks fix mechanics; therapy fix self-worth.
+The wound underneath the mechanics.
+
+1. **Guilt and Shame**
+* Decades of "lazy" and "failure" labels are chronic micro-trauma. They build internal self-hatred.
+* Systems fail while that core emotional wound is active.
+* Root: a neurodivergent brain in a neurotypical world. Not moral failure.
+
+2. **Action**
+* Separate identity from output. A failed task ≠ a failed human.
+* Intercept the inner critic loop. Catch the shame spiral early.
+* Process it in trauma-informed therapy (IFS, EMDR). Environment hacks fix mechanics; therapy fixes self-worth.

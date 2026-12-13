@@ -4,8 +4,8 @@ Field notes on living with ADHD and AuDHD. What worked, what failed, what I wish
 Eleven notes, best read in order. Skipping ahead works too.
 
 ### Other tools to help you
-TXT/PDF/EPUB/MD Reader: github.com/makrofreek/listentomyhomework
-Noise generator:        github.com/makrofreek/serhnoise
+- TXT/PDF/EPUB/MD Reader: github.com/makrofreek/listentomyhomework
+- Noise generator:        github.com/makrofreek/serhnoise
 
 ## Foundations
 

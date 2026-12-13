@@ -6,8 +6,8 @@
 * **Clear storage bins:** Use transparent containers. Hidden item = non-existent item.
 * **Friction engineering:** Lock phone in drawer to stop doomscrolling. Place gym shoes directly on floor path to force encounter.
 * **Door drop-zone ban:** Install wall hook right by entry. Zero keys or wallets on random flat tables.
-* **Point-of-Performance Cues:** Put object directly in path of action (keys on wallet, meds next to coffee maker).**
-* **Cron / Scripts / Reminders / Calendar:** Automate recurring bills, backups, and nag alerts, system timers, phone alarms with labels, so routine require zero recall.**
+* **Point-of-Performance Cues:** Put object directly in path of action (keys on wallet, meds next to coffee maker).
+* **Cron / Scripts / Reminders / Calendar:** Automate recurring bills, backups, and nag alerts, system timers, phone alarms with labels, so routine require zero recall.
 
 ### Focus & Time
 

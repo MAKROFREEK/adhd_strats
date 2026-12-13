@@ -3,10 +3,6 @@
 Field notes on living with ADHD and AuDHD. What worked, what failed, what I wish someone had said earlier. The aim is understanding, not perfection. Stop beating yourself up and change the environment instead.
 Eleven notes, best read in order. Skipping ahead works too.
 
-### Other tools to help you
-- TXT/PDF/EPUB/MD Reader: github.com/makrofreek/listentomyhomework
-- Noise generator:        github.com/makrofreek/serhnoise
-
 ## Foundations
 
 1. [Understanding yourself](adhd_strats/1_understanding_yourself.md) — INUC drivers, sensory load, RSD, working memory.
@@ -29,6 +25,12 @@ Eleven notes, best read in order. Skipping ahead works too.
 9. [Masking](adhd_strats/9_masking.md) — what the performance costs, how to repay it.
 10. [Trauma](adhd_strats/10_trauma.md) — shame as chronic micro-trauma.
 11. [Burnout](adhd_strats/11_burnout.md) — the crash, and the recovery protocol.
+
+
+### Other tools to help you
+- TXT/PDF/EPUB/MD Reader: github.com/makrofreek/listentomyhomework
+- Noise generator: github.com/makrofreek/serhnoise
+
 
 ## Notes
 

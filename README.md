@@ -28,7 +28,7 @@ Eleven notes, best read in order. Skipping ahead works too.
 
 
 ### Other tools to help you
-- TXT/PDF/EPUB/MD Reader: https://github.com/makrofreek/listentomyhomework
+- TXT/PDF/EPUB/MD Reader (aloud): https://github.com/makrofreek/listentomyhomework
 - Noise generator: https://github.com/makrofreek/sehrnoise
 
 

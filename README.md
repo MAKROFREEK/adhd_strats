@@ -1,8 +1,11 @@
 # ADHD_STRATS
 
 Field notes on living with ADHD and AuDHD. What worked, what failed, what I wish someone had said earlier. The aim is understanding, not perfection. Stop beating yourself up and change the environment instead.
-
 Eleven notes, best read in order. Skipping ahead works too.
+
+### Other tools to help you
+TXT/PDF/EPUB/MD Reader: github.com/makrofreek/listentomyhomework
+Noise generator:        github.com/makrofreek/serhnoise
 
 ## Foundations
 
